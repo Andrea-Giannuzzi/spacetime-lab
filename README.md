@@ -27,12 +27,14 @@ and extends its physics core.
 
 ## From the metric to the motion
 
-Everything starts from the line element $ds^2 = g_{\mu\nu}\,dx^\mu dx^\nu$,
+Everything starts from the line element $ds^2 = g_{\mu\nu} dx^\mu dx^\nu$,
 with signature $(-,+,+,+)$ and geometrized units, $G = c = 1$. From
 $g_{\mu\nu}$ the Christoffel symbols follow symbolically,
 
-$$\Gamma^\lambda_{\mu\nu} = \tfrac12\, g^{\lambda\sigma}\left(\partial_\mu g_{\sigma\nu}
-+ \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\right),$$
+```math
+\Gamma^\lambda_{\mu\nu} = \tfrac12\, g^{\lambda\sigma}\left(\partial_\mu g_{\sigma\nu}
++ \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\right),
+```
 
 and from them the Riemann tensor, its contractions and the Einstein tensor
 $G_{\mu\nu}$. Read backwards, Einstein's equations give the matter a metric
@@ -40,8 +42,10 @@ needs, $T_{\mu\nu} = G_{\mu\nu}/8\pi$; read forwards, with a source, they give
 the metric itself, as for a TOV star. Particles of charge $q$ and mass $m$
 follow
 
-$$\frac{du^\mu}{d\tau} + \Gamma^\mu_{\alpha\beta}\, u^\alpha u^\beta
-= \frac{q}{m}\, F^\mu{}_\nu\, u^\nu,$$
+```math
+\frac{du^\mu}{d\tau} + \Gamma^\mu_{\alpha\beta}\, u^\alpha u^\beta
+= \frac{q}{m}\, F^\mu{}_\nu\, u^\nu,
+```
 
 integrated with a fixed-step RK4 or with scipy's adaptive methods.
 
