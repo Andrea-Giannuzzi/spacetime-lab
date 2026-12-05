@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacetime-lab"
+version = "0.1.0"
+description = "Curved spacetimes from the metric up: curvature, geodesics and matter, symbolic with sympy and numerical with numpy and scipy"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "numpy>=2.0",
+    "sympy>=1.12",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

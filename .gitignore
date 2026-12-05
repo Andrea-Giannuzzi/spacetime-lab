@@ -1,0 +1,14 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local virtual environment and install metadata
+.venv/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+
+# Editor and macOS
+.vscode/
+.DS_Store
